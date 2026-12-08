@@ -35,6 +35,16 @@ Some ship on PC and on phones. Each platform links to its own store.
 - **[Teacade](https://lianes8studio.com/teacade)** · a tea pouring puzzle &nbsp; [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6823306403) [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jlianes.teacade) [![Trailer](https://img.shields.io/badge/Trailer-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=EuegfWJIIeQ)
 - **[I Wanna Be A Supernova](https://lianes8studio.com/supernova)** · the same chill space adventure, on your phone &nbsp; ![App Store · coming soon](https://img.shields.io/badge/App_Store-coming_soon-0D96F6?style=flat-square&logo=appstore&logoColor=white) ![Google Play · coming soon](https://img.shields.io/badge/Google_Play-coming_soon-414141?style=flat-square&logo=googleplay&logoColor=white)
 
+## Music
+
+Soundtracks by Lianes8 Studio, also at [lianes8studio.com/music](https://lianes8studio.com/music).
+
+- **Tied to the Beat** · [Spotify](https://open.spotify.com/album/4u8ggf7gY6Czgxf5FBgZ8L) · [Apple Music](https://music.apple.com/album/6843006936)
+- **Pidgeon Pocket** · [Spotify](https://open.spotify.com/album/3vRJVPg4cowhnYQv1rauo9) · [Apple Music](https://music.apple.com/album/6842667714)
+- **I Wanna Be a Supernova** · [Spotify](https://open.spotify.com/album/34zPExlZ6QfZV3vop979Na) · [Apple Music](https://music.apple.com/album/6842906063)
+- **GUTTERGLOW** · [Spotify](https://open.spotify.com/album/0ZbbCkF4oMolGXKxGa1a1x) · [Apple Music](https://music.apple.com/album/6843967643)
+- **Por y Para Siempre** (book soundtrack) · [Spotify](https://open.spotify.com/album/6uMs7JG8XRRuMYNh9yq0iN) · [Apple Music](https://music.apple.com/album/6843984627)
+
 ## Apps
 
 - **[Confetii](https://lianes8studio.com)** · birthday reminders, one per person &nbsp; [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6818829611) [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jlianes.birthdaynotifier) [![Trailer](https://img.shields.io/badge/Trailer-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=QIcbFdei2-w)
