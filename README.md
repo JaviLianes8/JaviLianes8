@@ -83,9 +83,9 @@ I keep publishing small, single-purpose Python libraries, each one typed and fre
 - **[hstsheader](https://github.com/JaviLianes8/hstsheader)** · parse and build the Strict-Transport-Security header · [PyPI](https://pypi.org/project/hstsheader/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[httpquoted](https://github.com/JaviLianes8/httpquoted)** · codec for the HTTP quoted-string primitive · [PyPI](https://pypi.org/project/httpquoted/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[httprange](https://github.com/JaviLianes8/httprange)** · parse and build Range and Content-Range headers · [PyPI](https://pypi.org/project/httprange/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
-- **[listunsub](https://github.com/JaviLianes8/listunsub)** · parse and build email List-Unsubscribe headers · [PyPI](https://pypi.org/project/listunsub/)
+- **[listunsub](https://github.com/JaviLianes8/listunsub)** · parse and build email List-Unsubscribe headers · [PyPI](https://pypi.org/project/listunsub/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[mediaparse](https://github.com/JaviLianes8/mediaparse)** · parse media type and Content-Type headers · [PyPI](https://pypi.org/project/mediaparse/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
-- **[permspolicy](https://github.com/JaviLianes8/permspolicy)** · parse and build the Permissions-Policy header · [PyPI](https://pypi.org/project/permspolicy/)
+- **[permspolicy](https://github.com/JaviLianes8/permspolicy)** · parse and build the Permissions-Policy header · [PyPI](https://pypi.org/project/permspolicy/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[preferhdr](https://github.com/JaviLianes8/preferhdr)** · parse and build Prefer and Preference-Applied headers · [PyPI](https://pypi.org/project/preferhdr/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[priorityheader](https://github.com/JaviLianes8/priorityheader)** · parse and build the Priority header · [PyPI](https://pypi.org/project/priorityheader/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[restful-checker](https://github.com/JaviLianes8/restful-checker)** · audits a REST API's design and reports issues · [PyPI](https://pypi.org/project/restful-checker/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
@@ -97,58 +97,58 @@ I keep publishing small, single-purpose Python libraries, each one typed and fre
 
 ### URIs and links
 
-- **[emailsyntax](https://github.com/JaviLianes8/emailsyntax)** · syntax-only email validation and normalization · [PyPI](https://pypi.org/project/emailsyntax/)
-- **[geouri](https://github.com/JaviLianes8/geouri)** · parse and build geo: URIs · [PyPI](https://pypi.org/project/geouri/)
+- **[emailsyntax](https://github.com/JaviLianes8/emailsyntax)** · syntax-only email validation and normalization · [PyPI](https://pypi.org/project/emailsyntax/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
+- **[geouri](https://github.com/JaviLianes8/geouri)** · parse and build geo: URIs · [PyPI](https://pypi.org/project/geouri/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[mailtolink](https://github.com/JaviLianes8/mailtolink)** · parse and build mailto: URIs · [PyPI](https://pypi.org/project/mailtolink/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[osc8link](https://github.com/JaviLianes8/osc8link)** · build, detect and strip OSC 8 hyperlinks · [PyPI](https://pypi.org/project/osc8link/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
-- **[srcset](https://github.com/JaviLianes8/srcset)** · parse and build the HTML srcset attribute · [PyPI](https://pypi.org/project/srcset/)
+- **[srcset](https://github.com/JaviLianes8/srcset)** · parse and build the HTML srcset attribute · [PyPI](https://pypi.org/project/srcset/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[teluri](https://github.com/JaviLianes8/teluri)** · parse and build tel: URIs · [PyPI](https://pypi.org/project/teluri/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[urlsyntax](https://github.com/JaviLianes8/urlsyntax)** · syntax-only HTTP URL validation and normalization · [PyPI](https://pypi.org/project/urlsyntax/)
 
 ### Text and encoding
 
 - **[bytetrunc](https://github.com/JaviLianes8/bytetrunc)** · truncate a string to a UTF-8 byte limit · [PyPI](https://pypi.org/project/bytetrunc/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
-- **[cellstr](https://github.com/JaviLianes8/cellstr)** · display-width aware len, slice and pad · [PyPI](https://pypi.org/project/cellstr/)
-- **[colfit](https://github.com/JaviLianes8/colfit)** · arrange strings into fitted terminal columns · [PyPI](https://pypi.org/project/colfit/)
-- **[colorsupport](https://github.com/JaviLianes8/colorsupport)** · detect a terminal stream color level · [PyPI](https://pypi.org/project/colorsupport/)
+- **[cellstr](https://github.com/JaviLianes8/cellstr)** · display-width aware len, slice and pad · [PyPI](https://pypi.org/project/cellstr/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
+- **[colfit](https://github.com/JaviLianes8/colfit)** · arrange strings into fitted terminal columns · [PyPI](https://pypi.org/project/colfit/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
+- **[colorsupport](https://github.com/JaviLianes8/colorsupport)** · detect a terminal stream color level · [PyPI](https://pypi.org/project/colorsupport/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[crock](https://github.com/JaviLianes8/crock)** · Crockford base32 for bytes and ints · [PyPI](https://pypi.org/project/crock/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
-- **[ellipt](https://github.com/JaviLianes8/ellipt)** · truncate strings with a start, middle or end ellipsis · [PyPI](https://pypi.org/project/ellipt/)
-- **[eolnorm](https://github.com/JaviLianes8/eolnorm)** · detect, normalize and count line endings · [PyPI](https://pypi.org/project/eolnorm/)
+- **[ellipt](https://github.com/JaviLianes8/ellipt)** · truncate strings with a start, middle or end ellipsis · [PyPI](https://pypi.org/project/ellipt/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
+- **[eolnorm](https://github.com/JaviLianes8/eolnorm)** · detect, normalize and count line endings · [PyPI](https://pypi.org/project/eolnorm/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[hexrgba](https://github.com/JaviLianes8/hexrgba)** · parse and normalize CSS hex colors · [PyPI](https://pypi.org/project/hexrgba/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[humanjoin](https://github.com/JaviLianes8/humanjoin)** · join strings into a natural-language phrase · [PyPI](https://pypi.org/project/humanjoin/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
-- **[idcheck](https://github.com/JaviLianes8/idcheck)** · validate and parse UUID and ULID strings · [PyPI](https://pypi.org/project/idcheck/)
+- **[idcheck](https://github.com/JaviLianes8/idcheck)** · validate and parse UUID and ULID strings · [PyPI](https://pypi.org/project/idcheck/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[secretmask](https://github.com/JaviLianes8/secretmask)** · redact secrets in strings and dicts before logging · [PyPI](https://pypi.org/project/secretmask/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[sniffbom](https://github.com/JaviLianes8/sniffbom)** · detect, name and strip a Unicode byte-order mark · [PyPI](https://pypi.org/project/sniffbom/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[stripcontrol](https://github.com/JaviLianes8/stripcontrol)** · remove or detect control characters in text · [PyPI](https://pypi.org/project/stripcontrol/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[tabstops](https://github.com/JaviLianes8/tabstops)** · expand and unexpand tabs by column · [PyPI](https://pypi.org/project/tabstops/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[unidash](https://github.com/JaviLianes8/unidash)** · fold Unicode punctuation to plain ASCII · [PyPI](https://pypi.org/project/unidash/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
-- **[zerowidth](https://github.com/JaviLianes8/zerowidth)** · detect and strip zero-width characters · [PyPI](https://pypi.org/project/zerowidth/)
+- **[zerowidth](https://github.com/JaviLianes8/zerowidth)** · detect and strip zero-width characters · [PyPI](https://pypi.org/project/zerowidth/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 
 ### Numbers and units
 
-- **[a1col](https://github.com/JaviLianes8/a1col)** · convert spreadsheet A1 references and indexes · [PyPI](https://pypi.org/project/a1col/)
-- **[bytesz](https://github.com/JaviLianes8/bytesz)** · convert byte counts to and from human sizes · [PyPI](https://pypi.org/project/bytesz/)
+- **[a1col](https://github.com/JaviLianes8/a1col)** · convert spreadsheet A1 references and indexes · [PyPI](https://pypi.org/project/a1col/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
+- **[bytesz](https://github.com/JaviLianes8/bytesz)** · convert byte counts to and from human sizes · [PyPI](https://pypi.org/project/bytesz/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[compactnum](https://github.com/JaviLianes8/compactnum)** · format and parse compact numbers (1.2k, 3.5M) · [PyPI](https://pypi.org/project/compactnum/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[indgroup](https://github.com/JaviLianes8/indgroup)** · format numbers in lakh and crore grouping · [PyPI](https://pypi.org/project/indgroup/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
-- **[intranges](https://github.com/JaviLianes8/intranges)** · convert between range strings and int lists · [PyPI](https://pypi.org/project/intranges/)
-- **[moneyparse](https://github.com/JaviLianes8/moneyparse)** · parse money strings into exact Decimal amounts · [PyPI](https://pypi.org/project/moneyparse/)
+- **[intranges](https://github.com/JaviLianes8/intranges)** · convert between range strings and int lists · [PyPI](https://pypi.org/project/intranges/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
+- **[moneyparse](https://github.com/JaviLianes8/moneyparse)** · parse money strings into exact Decimal amounts · [PyPI](https://pypi.org/project/moneyparse/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[figround](https://github.com/JaviLianes8/figround)** · significant-figures rounding and formatting · [PyPI](https://pypi.org/project/figround/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
-- **[wordsnum](https://github.com/JaviLianes8/wordsnum)** · parse spelled-out English numbers to int or float · [PyPI](https://pypi.org/project/wordsnum/)
+- **[wordsnum](https://github.com/JaviLianes8/wordsnum)** · parse spelled-out English numbers to int or float · [PyPI](https://pypi.org/project/wordsnum/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 
 ### Dates and time
 
-- **[busdays](https://github.com/JaviLianes8/busdays)** · business-day arithmetic with weekend and holiday masks · [PyPI](https://pypi.org/project/busdays/)
-- **[durospan](https://github.com/JaviLianes8/durospan)** · convert human durations to and from seconds · [PyPI](https://pypi.org/project/durospan/)
+- **[busdays](https://github.com/JaviLianes8/busdays)** · business-day arithmetic with weekend and holiday masks · [PyPI](https://pypi.org/project/busdays/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
+- **[durospan](https://github.com/JaviLianes8/durospan)** · convert human durations to and from seconds · [PyPI](https://pypi.org/project/durospan/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[monthweekday](https://github.com/JaviLianes8/monthweekday)** · find the nth weekday of a month · [PyPI](https://pypi.org/project/monthweekday/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[stepdates](https://github.com/JaviLianes8/stepdates)** · iterate dates by day, week, month or year · [PyPI](https://pypi.org/project/stepdates/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[tzoffset](https://github.com/JaviLianes8/tzoffset)** · parse and format numeric UTC offsets · [PyPI](https://pypi.org/project/tzoffset/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 
 ### Files and paths
 
-- **[dirsize](https://github.com/JaviLianes8/dirsize)** · total size and file count of a directory · [PyPI](https://pypi.org/project/dirsize/)
-- **[dupefind](https://github.com/JaviLianes8/dupefind)** · find duplicate files by staged hashing · [PyPI](https://pypi.org/project/dupefind/)
+- **[dirsize](https://github.com/JaviLianes8/dirsize)** · total size and file count of a directory · [PyPI](https://pypi.org/project/dirsize/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
+- **[dupefind](https://github.com/JaviLianes8/dupefind)** · find duplicate files by staged hashing · [PyPI](https://pypi.org/project/dupefind/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[durablewrite](https://github.com/JaviLianes8/durablewrite)** · durable, atomic cross-platform file writes · [PyPI](https://pypi.org/project/durablewrite/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
-- **[followtail](https://github.com/JaviLianes8/followtail)** · follow a growing file like tail -f · [PyPI](https://pypi.org/project/followtail/)
+- **[followtail](https://github.com/JaviLianes8/followtail)** · follow a growing file like tail -f · [PyPI](https://pypi.org/project/followtail/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[mimeatlas](https://github.com/JaviLianes8/mimeatlas)** · map file extensions to MIME types · [PyPI](https://pypi.org/project/mimeatlas/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[safejoin](https://github.com/JaviLianes8/safejoin)** · path-traversal-safe joining of base and parts · [PyPI](https://pypi.org/project/safejoin/)
 - **[shortenpath](https://github.com/JaviLianes8/shortenpath)** · abbreviate a path to fit a width · [PyPI](https://pypi.org/project/shortenpath/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
@@ -159,7 +159,7 @@ I keep publishing small, single-purpose Python libraries, each one typed and fre
 - **[atomicint](https://github.com/JaviLianes8/atomicint)** · thread-safe atomic integer · [PyPI](https://pypi.org/project/atomicint/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[backoffs](https://github.com/JaviLianes8/backoffs)** · pure backoff delay iterator with jitter · [PyPI](https://pypi.org/project/backoffs/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[calltimeout](https://github.com/JaviLianes8/calltimeout)** · run a callable with a wall-clock timeout · [PyPI](https://pypi.org/project/calltimeout/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
-- **[deadliner](https://github.com/JaviLianes8/deadliner)** · monotonic deadline and time-budget primitive · [PyPI](https://pypi.org/project/deadliner/)
+- **[deadliner](https://github.com/JaviLianes8/deadliner)** · monotonic deadline and time-budget primitive · [PyPI](https://pypi.org/project/deadliner/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[keyedlock](https://github.com/JaviLianes8/keyedlock)** · lock by key, parallel across different keys · [PyPI](https://pypi.org/project/keyedlock/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[latchkit](https://github.com/JaviLianes8/latchkit)** · one-shot latch and gate synchronization primitives · [PyPI](https://pypi.org/project/latchkit/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[periodictimer](https://github.com/JaviLianes8/periodictimer)** · drift-free repeating timer on a thread · [PyPI](https://pypi.org/project/periodictimer/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
@@ -170,15 +170,15 @@ I keep publishing small, single-purpose Python libraries, each one typed and fre
 
 ### Config, CLI and data
 
-- **[authkeyline](https://github.com/JaviLianes8/authkeyline)** · parse OpenSSH authorized_keys lines into records · [PyPI](https://pypi.org/project/authkeyline/)
+- **[authkeyline](https://github.com/JaviLianes8/authkeyline)** · parse OpenSSH authorized_keys lines into records · [PyPI](https://pypi.org/project/authkeyline/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[boolish](https://github.com/JaviLianes8/boolish)** · parse truthy and falsy strings to bool · [PyPI](https://pypi.org/project/boolish/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[dotreach](https://github.com/JaviLianes8/dotreach)** · get and set nested values by dotted path · [PyPI](https://pypi.org/project/dotreach/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[envname](https://github.com/JaviLianes8/envname)** · validate and sanitize environment variable names · [PyPI](https://pypi.org/project/envname/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[json-pretty-diff](https://github.com/JaviLianes8/json-pretty-diff)** · human-readable structural diff of two JSON documents · [PyPI](https://pypi.org/project/json-pretty-diff/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
-- **[logfmtkv](https://github.com/JaviLianes8/logfmtkv)** · parse and serialize logfmt key=value lines · [PyPI](https://pypi.org/project/logfmtkv/)
+- **[logfmtkv](https://github.com/JaviLianes8/logfmtkv)** · parse and serialize logfmt key=value lines · [PyPI](https://pypi.org/project/logfmtkv/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[postalcheck](https://github.com/JaviLianes8/postalcheck)** · validate and normalize postal codes by country · [PyPI](https://pypi.org/project/postalcheck/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[shtemplate](https://github.com/JaviLianes8/shtemplate)** · POSIX shell-style string expansion over a mapping · [PyPI](https://pypi.org/project/shtemplate/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
-- **[envread](https://github.com/JaviLianes8/envread)** · typed reader for environment variables · [PyPI](https://pypi.org/project/envread/)
+- **[envread](https://github.com/JaviLianes8/envread)** · typed reader for environment variables · [PyPI](https://pypi.org/project/envread/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[typedmultidict](https://github.com/JaviLianes8/typedmultidict)** · typed ordered multi-value dictionary · [PyPI](https://pypi.org/project/typedmultidict/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 
 
