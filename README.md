@@ -92,7 +92,7 @@ I keep publishing small, single-purpose Python libraries, each one typed and fre
 - **[retryheader](https://github.com/JaviLianes8/retryheader)** · parse and build the Retry-After header · [PyPI](https://pypi.org/project/retryheader/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[timingheader](https://github.com/JaviLianes8/timingheader)** · build and parse the Server-Timing header · [PyPI](https://pypi.org/project/timingheader/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[setcookie](https://github.com/JaviLianes8/setcookie)** · parse and build a single Set-Cookie header · [PyPI](https://pypi.org/project/setcookie/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
-- **[viaheader](https://github.com/JaviLianes8/viaheader)** · parse and build the HTTP Via header · [PyPI](https://pypi.org/project/viaheader/)
+- **[viaheader](https://github.com/JaviLianes8/viaheader)** · parse and build the HTTP Via header · [PyPI](https://pypi.org/project/viaheader/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[weblinking](https://github.com/JaviLianes8/weblinking)** · parse and build the HTTP Link header · [PyPI](https://pypi.org/project/weblinking/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 
 ### URIs and links
@@ -103,7 +103,7 @@ I keep publishing small, single-purpose Python libraries, each one typed and fre
 - **[osc8link](https://github.com/JaviLianes8/osc8link)** · build, detect and strip OSC 8 hyperlinks · [PyPI](https://pypi.org/project/osc8link/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[srcset](https://github.com/JaviLianes8/srcset)** · parse and build the HTML srcset attribute · [PyPI](https://pypi.org/project/srcset/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 - **[teluri](https://github.com/JaviLianes8/teluri)** · parse and build tel: URIs · [PyPI](https://pypi.org/project/teluri/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
-- **[urlsyntax](https://github.com/JaviLianes8/urlsyntax)** · syntax-only HTTP URL validation and normalization · [PyPI](https://pypi.org/project/urlsyntax/)
+- **[urlsyntax](https://github.com/JaviLianes8/urlsyntax)** · syntax-only HTTP URL validation and normalization · [PyPI](https://pypi.org/project/urlsyntax/) &nbsp; [![Lianes8 Certified](https://lianes8studio.com/certified/lianes8-certified-badge.svg)](https://lianes8studio.com/certified)
 
 ### Text and encoding
 
