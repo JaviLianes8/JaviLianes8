@@ -40,11 +40,11 @@ Some ship on PC and on phones. Each platform links to its own store.
 
 Soundtracks by Lianes8 Studio, also at [lianes8studio.com/music](https://lianes8studio.com/music).
 
-- **Tied to the Beat** · [Spotify](https://open.spotify.com/album/4u8ggf7gY6Czgxf5FBgZ8L) · [Apple Music](https://music.apple.com/album/6843006936)
-- **Pidgeon Pocket** · [Spotify](https://open.spotify.com/album/3vRJVPg4cowhnYQv1rauo9) · [Apple Music](https://music.apple.com/album/6842667714)
-- **I Wanna Be a Supernova** · [Spotify](https://open.spotify.com/album/34zPExlZ6QfZV3vop979Na) · [Apple Music](https://music.apple.com/album/6842906063)
-- **GUTTERGLOW** · [Spotify](https://open.spotify.com/album/0ZbbCkF4oMolGXKxGa1a1x) · [Apple Music](https://music.apple.com/album/6843967643)
-- **Por y Para Siempre** (book soundtrack) · [Spotify](https://open.spotify.com/album/6uMs7JG8XRRuMYNh9yq0iN) · [Apple Music](https://music.apple.com/album/6843984627)
+- **Tied to the Beat** · [Spotify](https://open.spotify.com/album/4u8ggf7gY6Czgxf5FBgZ8L) · [Apple Music](https://music.apple.com/album/6843006936) · [Amazon Music](https://music.amazon.com/albums/B0HTVFX7BS)
+- **Pidgeon Pocket** · [Spotify](https://open.spotify.com/album/3vRJVPg4cowhnYQv1rauo9) · [Apple Music](https://music.apple.com/album/6842667714) · [Amazon Music](https://music.amazon.com/albums/B0HTR6K3H5)
+- **I Wanna Be a Supernova** · [Spotify](https://open.spotify.com/album/34zPExlZ6QfZV3vop979Na) · [Apple Music](https://music.apple.com/album/6842906063) · [Amazon Music](https://music.amazon.com/albums/B0HTV9HNG3)
+- **GUTTERGLOW** · [Spotify](https://open.spotify.com/album/0ZbbCkF4oMolGXKxGa1a1x) · [Apple Music](https://music.apple.com/album/6843967643) · [Amazon Music](https://music.amazon.com/albums/B0HV4LKBF7)
+- **Por y Para Siempre** (book soundtrack) · [Spotify](https://open.spotify.com/album/6uMs7JG8XRRuMYNh9yq0iN) · [Apple Music](https://music.apple.com/album/6843984627) · [Amazon Music](https://music.amazon.com/albums/B0HV4G5JJ8)
 
 ## Apps
 
